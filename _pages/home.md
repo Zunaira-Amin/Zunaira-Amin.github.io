@@ -1,7 +1,6 @@
-
 ---
-title: "About"
-permalink: /research/
+title: "Home"
+permalink: /
 author_profile: true
 ---
 
