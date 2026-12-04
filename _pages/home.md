@@ -14,7 +14,7 @@ My research lies in Environmental Economics, with a particular focus on the econ
 [Prof.Zulfiqar Shah](https://pure.hud.ac.uk/en/persons/zulfiqar-shah/)(Supervisor), [Abhijit Sharma](https://pure.hud.ac.uk/en/persons/abhijit-sharma/)
 
 **Job Market Paper**
-[The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance]
+The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance
 
 <details> <summary><strong>**Abstract**</strong></summary>
 
@@ -22,4 +22,4 @@ My research lies in Environmental Economics, with a particular focus on the econ
 </details>
 
 **Research Interests**
-Environmental Economics.
+Environmental Economics, Time-Series Econometrics, Panel Data Econometrics
