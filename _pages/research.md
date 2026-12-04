@@ -4,6 +4,7 @@ permalink: /research/
 author_profile: true
 ---
 
+
 <p style="margin: 0 0 2px 0;"><strong>Job Market Paper:</strong><br>
 The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance
 </p>
@@ -15,16 +16,20 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 </div>
 </details>
 
+<div style="margin-top: 22px;">
 <p style="margin: 0 0 2px 0;">
 <strong>Working Papers:</strong><br>
 1. Sustainability and Economic Resilience: A SLR of Technological Innovation and Renewable Energy Transition <em>(Manuscript submitted)</em><br>
 2. Not All Green Technologies Are Equally Green: Do Institutions Make Them Effective? <em>(Manuscript submitted)</em><br>
 3. Driving the Clean Energy Transition through Renewable Energy Investment: The Roles of Financial Development and Institutional Quality <em>(Manuscript submitted)</em>
 </p>
+</div>
 
+<div style="margin-top: 22px;">
 <p style="margin: 0 0 2px 0;">
 <strong>Work in Progress:</strong><br>
 1. Do Extreme Weather Events Intensify the Adverse Health Consequences of Traditional Cooking Practices among Women in Developing Countries, and Does Access to Clean Energy Reduce This Vulnerability?<br>
 2. Climate Change, Air Pollution and Respiratory Health: Evidence from Pakistan's Smog Crisis
 </p>
+</div>
 
