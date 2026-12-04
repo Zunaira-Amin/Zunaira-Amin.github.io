@@ -15,13 +15,13 @@ My research lies in Environmental Economics, with a particular focus on the econ
 
 **Job Market Paper**
 
-The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance
+*The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance*
 
-<details> <summary><strong>**Abstract**</strong></summary>
+<details> <summary><strong>Abstract</strong></summary>
 
 [Climate-related shocks increasingly affect macroeconomic performance across countries by reducing economic productivity, risking human health, degrading ecosystems and reducing overall resilience of countries. Using panel data of 140 countries over the period 2000–2021 and employing a dynamic system GMM estimator, we analyse the direct and moderating effects of climate shocks and environmental sustainability on economic performance. Furthermore, we differentiate 140 countries into low, medium, and high resilience groups to examine whether the economic effects of climate shocks and the moderating role of environmental sustainability vary with countries resilience capacities. The findings reveal heterogenous economic effects across these groups, with humidity, precipitation, and temperature shocks exhibiting distinct patterns of association with economic performance. Humidity shocks are more pronounced in the low and medium resilience groups, precipitation shocks show a significant adverse association primarily in the medium resilience group, while temperature shocks adversely affect economic performance in low resilience countries. Additionally, environmental sustainability moderates the economic effects of climate shocks, highlighting the importance of countries resilience capacities in shaping the relationship between climate related disturbances and economic performance. Overall, the findings highlight the importance of integrating environmental sustainability strategies to strengthen macro-economic stability in tackling the climate crisis.]
 </details>
 
 **Research Interests**
 
-Environmental Economics, Time-Series Econometrics, Panel Data Econometrics
+*Environmental Economics, Time-Series Econometrics, Panel Data Econometrics*
