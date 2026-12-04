@@ -4,9 +4,12 @@ permalink: /research/
 author_profile: true
 ---
 
-<h2 style="margin-bottom: 5px;">Job Market Paper</h2><hr style="margin-top: 0; margin-bottom: 12px;">
+<p style="margin: 0 0 2px 0;"><strong>Job Market Paper:</strong><br>
+  
+*The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance*
 
-**The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance**
+</p>
+
 <details>
 <summary><strong>Abstract</strong></summary>
 <div style="text-align: justify; line-height: 1.6; margin-top: 10px;">
@@ -14,14 +17,14 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 </div>
 </details>
 
-<h2 style="margin-bottom: 5px;">Working Papers</h2>
-<hr style="margin-top: 0; margin-bottom: 12px;">
-
+<p style="margin: 0 0 2px 0;"><strong>Job Market Paper:</strong><br>
+  
 **1. Sustainability and Economic Resilience: A SLR of Technological Innovation and Renewable Energy Transition** (*Manuscript submitted*)
-
 **2. Not All Green Technologies Are Equally Green: Do Institutions Make Them Effective?** (*Manuscript submitted*)
+**3. Driving the Clean Energy Transition through Renewable Energy Investment: The Roles of Financial Development and Institutional Quality** (*Manuscript submitted*
+</p>
 
-**3. Driving the Clean Energy Transition through Renewable Energy Investment: The Roles of Financial Development and Institutional Quality** (*Manuscript submitted*)
+
 
 <h2 style="margin-bottom: 5px;">Work in Progress</h2>
 <hr style="margin-top: 0; margin-bottom: 12px;">
