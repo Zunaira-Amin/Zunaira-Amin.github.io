@@ -15,7 +15,7 @@ My research lies in Environmental Economics, with a particular focus on the econ
 
 **Job Market Paper**
 
-*The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance*
+<p><strong>The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance</strong></p>
 
 <details> <summary><strong>Abstract</strong></summary>
 
