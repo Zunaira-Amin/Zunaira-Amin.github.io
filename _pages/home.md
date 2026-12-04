@@ -11,7 +11,7 @@ My research lies in Environmental Economics, with a particular focus on the econ
 **I am on the 2027–28 job market.**
 
 **Committee:**  
-[Prof.Zulfiqar Shah](https://pure.hud.ac.uk/en/persons/zulfiqar-shah/)(Supervisor), [Abhijit Sharma](https://pure.hud.ac.uk/en/persons/abhijit-sharma/)
+[Prof.Zulfiqar Shah](https://pure.hud.ac.uk/en/persons/zulfiqar-shah/)(Supervisor), [Abhijit Sharma](https://pure.hud.ac.uk/en/persons/abhijit-sharma/)(Co-Supervisor)
 
 **Job Market Paper**
 The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance
