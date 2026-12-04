@@ -24,4 +24,4 @@ My research lies in Environmental Economics, with a particular focus on the econ
 
 **Research Interests**
 
-*Environmental Economics, Time-Series Econometrics, Panel Data Econometrics*
+Environmental Economics, Time-Series Econometrics, Panel Data Econometrics
