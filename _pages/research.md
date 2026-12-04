@@ -33,3 +33,30 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 </p>
 </div>
 
+
+<div style="margin-top: 22px;">
+<p style="margin: 0 0 2px 0;">
+<strong>Conference Presentations:</strong><br>
+
+<strong>2026</strong><br>
+- BAFA Conference, Aston University, United Kingdom.<br>
+- Annual Conference of the Academy of Sustainable Finance, Accounting, Accountability & Governance, Boğaziçi University, Türkiye.<br>
+- Royal Economic Society Conference, Newcastle University, United Kingdom.<br>
+- Graduate Climate Conference, University of Washington, USA.<br>
+
+<strong>2025</strong><br>
+- Postgraduate Research Conference, University of Huddersfield, United Kingdom.<br>
+- Annual Huddersfield Business School Conference, University of Huddersfield, United Kingdom.<br>
+- Annual Conference of the Academy of Sustainable Finance, Accounting, Accountability & Governance, University of Westminster, United Kingdom.<br>
+- Overshoot Conference, International Institute for Applied Systems Analysis (IIASA), Austria.
+</p>
+</div>
+
+<div style="margin-top: 22px;">
+<p style="margin: 0 0 2px 0;">
+<strong>Seminar:</strong><br>
+<strong>2025</strong><br>
+- Workshop on Environmental Sustainability, Northern Productivity Hub, United Kingdom.
+</p>
+</div>
+
