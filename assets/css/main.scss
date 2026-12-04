@@ -1,9 +1,10 @@
-
 ---
 ---
-
 /*
  * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
 @import
@@ -33,33 +34,4 @@
     "layout/page",
     "layout/archive",
     "layout/sidebar"
-;
-
-/* Mobile font adjustments */
-@media screen and (max-width: 768px) {
-  html {
-    font-size: 14px;
-  }
-
-  body {
-    font-size: 0.95rem;
-    line-height: 1.6;
-  }
-
-  h1 {
-    font-size: 1.7rem;
-  }
-
-  h2 {
-    font-size: 1.35rem;
-  }
-
-  h3 {
-    font-size: 1.15rem;
-  }
-
-  p, li {
-    font-size: 0.95rem;
-    line-height: 1.6;
-  }
-}
+; 
