@@ -56,7 +56,7 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 <p style="margin: 0 0 2px 0;">
 <strong>Seminar:</strong><br>
 <strong>2025</strong><br>
-- Workshop on Environmental Sustainability, Northern Productivity Hub, United Kingdom.
+- Seminar on Environmental Sustainability, Northern Productivity Hub, United Kingdom.
 </p>
 </div>
 
