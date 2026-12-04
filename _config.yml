@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Zunaira Amin | PhD Researcher in Economics"
+title                    : "Zunaira Amin"
 title_separator          : "-"
 name                     : &name "Zunaira Amin"
 description              : &description "PhD Researcher in Economics at the University of Huddersfield, specialising in Environmental Economics."   # Update this with a general description of your site, this is the default if not overridden by a page
