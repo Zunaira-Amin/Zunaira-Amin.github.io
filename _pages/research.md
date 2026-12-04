@@ -18,13 +18,9 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 ---
 **1. Sustainability and Economic Resilience: A SLR of Technological Innovation and Renewable Energy Transition** (*Manuscript submitted*)
 
-**2. Not All Green Technologies Are Equally Green: Do Institutions Make Them Effective?**
+**2. Not All Green Technologies Are Equally Green: Do Institutions Make Them Effective?** (*Manuscript submitted*)
 
-*Manuscript submitted to a journal*
-
-**3. Driving the Clean Energy Transition through Renewable Energy Investment: The Roles of Financial Development and Institutional Quality**
-
-*Manuscript in preparation*
+**3. Driving the Clean Energy Transition through Renewable Energy Investment: The Roles of Financial Development and Institutional Quality** (*Manuscript submitted*)
 
 ## Work in Progress
 ---
