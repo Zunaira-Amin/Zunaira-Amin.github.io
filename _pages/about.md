@@ -1,11 +1,8 @@
 
 ---
-permalink: /
 title: "About"
+permalink: /research/
 author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
 ---
 
 **I am a PhD researcher in Economics at the University of Huddersfield, United Kingdom.**
