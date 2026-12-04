@@ -32,6 +32,35 @@
 
     "layout/forms",
 
+   /* Mobile font adjustments */
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  body {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
     "layout/page",
     "layout/archive",
     "layout/sidebar"
