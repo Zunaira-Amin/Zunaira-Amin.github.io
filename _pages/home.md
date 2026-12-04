@@ -1,5 +1,5 @@
 ---
-title: "about"
+title: ""
 permalink: /
 author_profile: true
 ---
