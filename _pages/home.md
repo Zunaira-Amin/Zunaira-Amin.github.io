@@ -24,6 +24,9 @@ Climate-related shocks increasingly affect macroeconomic performance across coun
 </div>
 </details>
 
+
 <p style="margin: 0 0 2px 0;"><strong>Research interests:</strong><br>                                    
 Environmental Economics; Time-Series Econometrics; Panel Data Econometrics.
 </p>
+
+
