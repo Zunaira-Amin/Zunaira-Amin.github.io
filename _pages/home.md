@@ -23,6 +23,6 @@ The Role of Environmental Sustainability in Mitigating the Impact of Climate Sho
 </details>
 
 <p style="margin: 0 0 2px 0;">
-<strong>Research nterests:</strong>
+<strong>Research nterests:</strong><br>                                    
 Environmental Economics; Time-Series Econometrics; Panel Data Econometrics.
 </p>
