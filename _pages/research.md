@@ -1,11 +1,29 @@
 ---
-title: "About"
+title: "Research"
 permalink: /research/
 author_profile: true
 ---
 
-**I am a PhD researcher in Economics at the University of Huddersfield, United Kingdom.**
+## Working Papers
 
-My research lies in Environmental Economics, with a particular focus on the economic and environmental challenges associated with climate change and the transition towards sustainable development. My work examines the role of environmental sustainability in mitigating the economic impacts of climate shocks, the contribution of green technological innovation to environmental improvement, and the role of renewable energy investment in supporting the clean energy transition. A central theme across my research is the role of institutional arrangements in influencing these relationships and determining the effectiveness of sustainable development strategies.
+**1. The Role of Environmental Sustainability in Mitigating the Impact of Climate Shocks on Economic Performance**
 
-**I am on the 2027–28 job market.**
+*Draft available*
+
+**2. Sustainability and Economic Resilience: A SLR of Technological Innovation and Renewable Energy Transition**
+
+*Draft available*
+
+**3. Not All Green Technologies Are Equally Green: Do Institutions Make Them Effective?**
+
+*Draft available*
+
+**4. Sustainability and Economic Resilience: A SLR of technological innovation and renewable energy transition**
+
+*Draft available*
+
+## Work in Progress
+
+**1. Do Extreme Weather Events Intensify the Adverse Health Consequences of Traditional Cooking Practices among Women in Developing Countries, and Does Access to Clean Energy Reduce This Vulnerability?**
+
+**2. Climate Change, Air Pollution and Respiratory Health: Evidence from Pakistan's Smog Crisis**
